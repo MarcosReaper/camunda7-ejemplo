@@ -1,0 +1,11 @@
+spring.datasource.url: jdbc:h2:file:./camunda-h2-database
+spring.data.mongodb.uri: mongodb://root:example_password@localhost:27017/camunda_logs?authSource=admin
+
+camunda:
+  bpm:
+    admin-user:
+      id: root
+      password: toor
+    generic-properties:
+      properties:
+        enforceHistoryTimeToLive: false  
